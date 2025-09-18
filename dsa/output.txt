@@ -1,1 +1,9 @@
-false
+Test 1 | Input: [3, 4, 5, 1, 2] | Output: true
+Test 2 | Input: [2, 1, 3, 4] | Output: false
+Test 3 | Input: [1, 2, 3] | Output: true
+Test 4 | Input: [1, 1, 1] | Output: true
+Test 5 | Input: [10] | Output: true
+Test 6 | Input: [] | Output: true
+Test 7 | Input: [5, 4, 3, 2, 1] | Output: false
+Test 8 | Input: [2, 3, 4, 5, 1] | Output: true
+Test 9 | Input: [1, 2, 3, 4, 5] | Output: true
