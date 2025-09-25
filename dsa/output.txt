@@ -1,40 +1,17 @@
--------------------------------------------------
-Test 1 Input: [3, 0, 1]
-Test 1 Output (XOR): 2
-Test 1 Output (Sum of Natural Numbers): 2
-Test 1 Output (Sorting): 2
--------------------------------------------------
-Test 2 Input: [0, 1]
-Test 2 Output (XOR): 2
-Test 2 Output (Sum of Natural Numbers): 2
-Test 2 Output (Sorting): 2
--------------------------------------------------
-Test 3 Input: [9, 6, 4, 2, 3, 5, 7, 0, 1]
-Test 3 Output (XOR): 8
-Test 3 Output (Sum of Natural Numbers): 8
-Test 3 Output (Sorting): 8
--------------------------------------------------
-Test 4 Input: [0]
-Test 4 Output (XOR): 1
-Test 4 Output (Sum of Natural Numbers): 1
-Test 4 Output (Sorting): 1
--------------------------------------------------
-Test 5 Input: [1]
-Test 5 Output (XOR): 0
-Test 5 Output (Sum of Natural Numbers): 0
-Test 5 Output (Sorting): 0
--------------------------------------------------
-Test 6 Input: []
-Test 6 Output (XOR): 0
-Test 6 Output (Sum of Natural Numbers): 0
-Test 6 Output (Sorting): 0
--------------------------------------------------
-Test 7 Input: [0, 1, 2, 3, 4]
-Test 7 Output (XOR): 5
-Test 7 Output (Sum of Natural Numbers): 5
-Test 7 Output (Sorting): 5
--------------------------------------------------
-Test 8 Input: [5, 4, 3, 2, 1]
-Test 8 Output (XOR): 0
-Test 8 Output (Sum of Natural Numbers): 0
-Test 8 Output (Sorting): 0
+Subarray: 1  | Sum = 1
+Subarray: 1 2  | Sum = 3
+Subarray: 1 2 3  | Sum = 6
+Subarray: 1 2 3 4  | Sum = 10
+Subarray:  | Sum = 1
+Subarray: 2  | Sum = 3
+Subarray: 2 3  | Sum = 6
+Subarray: 2 3 4  | Sum = 10
+Subarray:  | Sum = 1
+Subarray:  | Sum = 3
+Subarray: 3  | Sum = 6
+Subarray: 3 4  | Sum = 10
+Subarray:  | Sum = 1
+Subarray:  | Sum = 3
+Subarray:  | Sum = 6
+Subarray: 4  | Sum = 10
+2
