@@ -1,17 +1,2 @@
-Subarray: 1  | Sum = 1
-Subarray: 1 2  | Sum = 3
-Subarray: 1 2 3  | Sum = 6
-Subarray: 1 2 3 4  | Sum = 10
-Subarray:  | Sum = 1
-Subarray: 2  | Sum = 3
-Subarray: 2 3  | Sum = 6
-Subarray: 2 3 4  | Sum = 10
-Subarray:  | Sum = 1
-Subarray:  | Sum = 3
-Subarray: 3  | Sum = 6
-Subarray: 3 4  | Sum = 10
-Subarray:  | Sum = 1
-Subarray:  | Sum = 3
-Subarray:  | Sum = 6
-Subarray: 4  | Sum = 10
-2
+5
+5

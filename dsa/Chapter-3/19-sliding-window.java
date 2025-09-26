@@ -1,3 +1,4 @@
+// find the max length of the sub array that with sum = k
 import java.util.*  ;
 
 
@@ -16,6 +17,9 @@ public class Main {
 
         int len = sol.slidingWindowBruteForce() ;
         System.out.println(len) ;
+
+        int len2 = sol.slidingWindowBetter() ;
+        System.out.println(len2) ;
 
     }
 }
@@ -40,15 +44,11 @@ class Solution {
 
             int sum = 0 ;
 
-            for (int j = 0 ; j < nums.length ; j++) {
+            for (int j = i ; j < nums.length ; j++) {
 
                 sum += nums[j] ;
 
-                // System.out.print("Subarray: ");
-                // for (int x = i ; x <= j ; x++) {
-                //     System.out.print(nums[x] + " ");
-                // }
-                // System.out.println(" | Sum = " + sum);
+                
 
                 if (sum == k) {
                     
@@ -58,6 +58,39 @@ class Solution {
         }
 
         return len ;
+    }
+
+    int slidingWindowBetter() {
+
+        Map <Integer , Integer> map = new HashMap <> () ;
+
+        int len = 0 , sum = 0 ;
+
+        for (int i = 0 ; i < nums.length ; i++) {
+
+            sum += nums[i] ;
+
+
+            if (sum == k) len = i + 1 ;
+
+
+            if (map.containsKey(sum - k)) {
+
+                len = Math.max(len ,i - map.get(sum - k)) ;
+            }
+
+            if (!map.containsKey(sum)) {
+                
+                map.put(sum , i) ;
+
+            }
+
+
+            
+
+        }
+        return len ;
+        
     }
 }
 
