@@ -18,6 +18,8 @@ public class Main {
 
         System.out.println(sol.slidingWindow()) ;
 
+        System.out.println(sol.shrinkingWindow()) ;
+
 
     }
 }
@@ -92,6 +94,35 @@ class Solution {
             map.putIfAbsent(sum , i) ;
         }
 
+
+        return maxLen ;
+    }
+
+    int shrinkingWindow() {
+
+        int left = 0 , 
+            right = 0 , 
+            maxLen = 0 ,
+            sum = 0 ;
+
+
+        while (right < nums.length) {
+
+            sum += nums[right] ;
+
+
+            while (sum > target && left <= right) {
+
+                sum -= nums[left++] ;
+            }
+
+            if (sum == target) maxLen = Math.max(maxLen , right - left + 1) ;
+
+
+            right++ ;
+
+
+        }
 
         return maxLen ;
     }
