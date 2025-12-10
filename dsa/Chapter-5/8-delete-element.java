@@ -18,7 +18,7 @@ public class Main {
         Node head = ll.convert() ;
         ll.show(head) ;
 
-        head = ll.deleteElement(head , value) ;
+        head = ll.deleteValue(head , value) ;
         ll.show(head) ;
     }
 }
@@ -79,7 +79,7 @@ class LinkedList {
         return ;
     }
 
-    Node deleteK (Node head , int element) {
+    Node deleteValue (Node head , int element) {
 
         if (head == null) return head ;
 
