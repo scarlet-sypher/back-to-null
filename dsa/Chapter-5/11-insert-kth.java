@@ -102,10 +102,11 @@ class Solution {
         int count = 1 ;
         Node current = head ;
 
-        while (current != null) {
+        while (current.next != null) {
 
-            if (position == count) break ;
+            if (position == count - 1) break ;
             count += 1;
+
             current = current.next  ;
 
         }
